@@ -1,0 +1,20 @@
+# This is a .gitignore file for my Flutter project
+__pycache__/
+*.pyc
+.venv/
+
+
+.dart_tool/
+build/
+flutter_*.log
+
+android/.gradle/
+android/key.properties
+ios/Pods/
+
+.vscode/
+.idea/
+*.iml
+
+.DS_Store
+Thumbs.db
